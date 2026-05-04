@@ -1,0 +1,18 @@
+server:
+  port: 8087
+
+spring:
+  application:
+    name: ai-service
+  ai:
+    openai:
+      api-key: sk-a75e4c2e212e4d8fbe8d1d5684cab680
+      base-url: https://dashscope.aliyuncs.com/compatible-mode
+      chat:
+        options:
+          model: qwen3.6-plus
+          temperature: 0.8
+logging:
+  level:
+    org.springframework.ai: debug
+    com.test: debug
